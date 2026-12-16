@@ -21,7 +21,7 @@ Tenho experiência prática com desenvolvimento e manutenção de sites, integra
 
 Desenvolvimento e manutenção de uma aplicação web para apresentação institucional, consulta de oportunidades, cadastro de candidatos e gerenciamento administrativo.
 
-- Site: https://rhsafira-manaus.netlify.app/
+- Site: https://rh-safira-manaus.netlify.app/
 - Código-fonte: https://github.com/Gus-cavalcante/rh-safira-site
 - Estudo de caso: https://github.com/Gus-cavalcante/rh-safira-site/blob/docs/professional-readme-pt-br/docs/ESTUDO-DE-CASO.md
 
