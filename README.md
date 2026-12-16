@@ -36,3 +36,5 @@ Busco uma oportunidade como Desenvolvedor Full Stack Júnior para aplicar meus c
 ## 📫 Contato
 
 - GitHub: https://github.com/Gus-cavalcante
+- E-mail: gustavojdeus@gmail.com
+  
