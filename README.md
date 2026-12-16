@@ -1,16 +1,38 @@
-## Hi there 👋
+# Olá! Eu sou Gustavo Cavalcante 👋
 
-<!--
-**Gus-cavalcante/Gus-cavalcante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Web | Full Stack em formação
 
-Here are some ideas to get you started:
+Sou estudante de Análise e Desenvolvimento de Sistemas pela Estácio e tenho interesse no desenvolvimento de aplicações web, tecnologia e soluções digitais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência prática com desenvolvimento e manutenção de sites, integração com serviços externos, organização de código e publicação de aplicações.
+
+## 🚀 Tecnologias e ferramentas
+
+- HTML5
+- CSS3
+- JavaScript
+- Supabase
+- Git e GitHub
+- Netlify
+
+## 💻 Projetos em destaque
+
+### RH Safira — Plataforma institucional de recrutamento
+
+Desenvolvimento e manutenção de uma aplicação web para apresentação institucional, consulta de oportunidades, cadastro de candidatos e gerenciamento administrativo.
+
+- Site: https://rhsafira-manaus.netlify.app/
+- Código-fonte: https://github.com/Gus-cavalcante/rh-safira-site
+- Estudo de caso: https://github.com/Gus-cavalcante/rh-safira-site/blob/docs/professional-readme-pt-br/docs/ESTUDO-DE-CASO.md
+
+## 🎓 Formação
+
+- Análise e Desenvolvimento de Sistemas — Estácio (em andamento).
+
+## 🎯 Objetivo profissional
+
+Busco uma oportunidade como Desenvolvedor Full Stack Júnior para aplicar meus conhecimentos, participar de projetos reais e evoluir profissionalmente em uma equipe de tecnologia.
+
+## 📫 Contato
+
+- GitHub: https://github.com/Gus-cavalcante
